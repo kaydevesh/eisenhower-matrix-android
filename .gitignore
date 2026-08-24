@@ -10,3 +10,5 @@ build/
 local.properties
 *.apk
 *.aab
+node_modules/
+.vite/
