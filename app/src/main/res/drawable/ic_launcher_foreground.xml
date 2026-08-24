@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 2x2 grid representing the Eisenhower Matrix -->
+    <group
+        android:translateX="14"
+        android:translateY="14">
+
+        <!-- DO quadrant (top-left) -->
+        <path
+            android:fillColor="#E5484D"
+            android:pathData="M0,0h37v37H0z" />
+
+        <!-- SCHEDULE quadrant (top-right) -->
+        <path
+            android:fillColor="#3E63DD"
+            android:pathData="M43,0h37v37H43z" />
+
+        <!-- DELEGATE quadrant (bottom-left) -->
+        <path
+            android:fillColor="#F5A623"
+            android:pathData="M0,43h37v37H0z" />
+
+        <!-- ELIMINATE quadrant (bottom-right) -->
+        <path
+            android:fillColor="#30A46C"
+            android:pathData="M43,43h37v37H43z" />
+
+        <!-- Grid lines -->
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:pathData="M40,0v80M0,40h80" />
+
+        <!-- Checkmark -->
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M20,28l-6,6l-4,-4" />
+
+    </group>
+</vector>
